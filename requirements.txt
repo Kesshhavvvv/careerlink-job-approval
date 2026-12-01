@@ -1,0 +1,4 @@
+google-auth==2.63.1
+google-auth-oauthlib==1.5.0
+playwright==1.65.2
+requests==2.34.2

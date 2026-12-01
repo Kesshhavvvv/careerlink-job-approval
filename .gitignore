@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+
+# Never commit Google OAuth tokens or client secrets
+credentials.json
+*credentials*.json
+!authorize_sheets.py
+!.env.example
