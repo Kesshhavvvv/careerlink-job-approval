@@ -10,16 +10,29 @@ Python tooling that reads approve/reject decisions from a Google Sheet and appli
 
 ## Demo
 
+A 40-second launch film of the automation, made from a recording of one real run.
+
 | Video | Who it's for |
 |---|---|
 | [`demo/demo-full.mp4`](demo/demo-full.mp4) | Internal: real postings, unblurred |
 | [`demo/demo-blurred.mp4`](demo/demo-blurred.mp4) | Shareable: job titles, employers and posting details blurred |
 
-Both are recordings of one real run (77 s, no narration):
-- 10 postings checked
-- 9 approved and verified
-- 1 skipped because it was already open
-- 2 stalled on the first pass and were approved on a rerun
+**The claim:** about 600 postings that would take 15 people 3–4 weeks to approve by hand were done in about
+1.5 hours by the script. These are the author's own figures; the film shows them as stated and derives nothing
+from them.
+
+**What's real on screen:**
+- The CareerLink screens are a recording of a real run: 10 postings checked, 9 approved and verified, 1 skipped
+  because it was already open. That footage is sped up 6× in the payoff, and the film says so.
+- The Google Sheet is a real screenshot. Row 607's values ("Research", "Artificial Intelligence") are the ones the
+  script puts into that posting's form.
+- The 15-screen grid is labelled as an illustration.
+
+**Credits:**
+- Music from the HeyGen music library.
+- "Impact" by original_sound, CC BY 3.0. "Deep Whoosh #6" by Kinoton, CC0.
+- Other sound effects from the HyperFrames bundled library.
+- Made with [HyperFrames](https://hyperframes.heygen.com).
 
 ## How it works
 
