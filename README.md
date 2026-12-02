@@ -10,16 +10,12 @@ Python tooling that reads approve/reject decisions from a Google Sheet and appli
 
 ## Demo
 
-A 40-second launch film of the automation, made from a recording of one real run.
+A 40-second launch film of the automation, made from a recording of one real run:
+[`demo/demo-blurred.mp4`](demo/demo-blurred.mp4). Job titles, employers and posting details are blurred.
 
-| Video | Who it's for |
-|---|---|
-| [`demo/demo-full.mp4`](demo/demo-full.mp4) | Internal: real postings, unblurred |
-| [`demo/demo-blurred.mp4`](demo/demo-blurred.mp4) | Shareable: job titles, employers and posting details blurred |
-
-**The claim:** about 600 postings that would take 15 people 3–4 weeks to approve by hand were done in about
-1.5 hours by the script. These are the author's own figures; the film shows them as stated and derives nothing
-from them.
+**The claim:** about 600 postings that would take a 15-person team about 4 months to approve by hand (roughly
+$60,000 of staff time) were done in about 1.5 hours by the script. These are the author's own estimates; the film
+shows them as stated and derives nothing from them.
 
 **What's real on screen:**
 - The CareerLink screens are a recording of a real run: 10 postings checked, 9 approved and verified, 1 skipped
@@ -174,7 +170,7 @@ python careerlink_sync.py --apply   --adapter careerlink_browser --job-id <JOB_I
 | `config.py` | Loads `.env` |
 | `.env.example` | Every setting, with placeholders |
 | `INSTRUCTIONS.md` | Runbook for day-to-day use |
-| `demo/` | The two demo videos |
+| `demo/` | The demo video (blurred) |
 
 ## Limits
 
